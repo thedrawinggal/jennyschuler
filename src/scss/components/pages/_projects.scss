@@ -1,0 +1,78 @@
+.projects{
+
+  .projects-wrapper{
+    width: calc(90% - 30px);
+    margin: auto;
+    @media(max-width: $LESS_THAN_MD) {
+        width: 100%;
+    }
+  }
+
+  .project-preview{
+    border: 1px solid $PRIMARY;
+    margin-bottom: 60px;
+    @media(max-width: $LESS_THAN_MD) {
+        margin-bottom: 40px;
+    }
+
+    .preview-info{
+      .project-info-content{
+
+        &.single{
+          padding: 30px 60px;
+          @media(max-width: $LESS_THAN_LG) {
+              padding: 30px 10px 30px 10px;
+          }
+          @media(max-width: $LESS_THAN_MD) {
+              padding: 30px;
+          }
+          @media(max-width: $LESS_THAN_MD) {
+              padding: 10px 20px 10px 20px;
+          }
+        }
+        &.thumbnail{
+          padding: 30px;
+          @media(max-width: $LESS_THAN_LG) {
+              padding: 0 10px 30px 10px;
+          }
+          @media(max-width: $LESS_THAN_MD) {
+              padding: 0 30px 30px 30px;
+          }
+          @media(max-width: $LESS_THAN_MD) {
+              padding: 0 20px 10px 20px;
+          }
+        }
+      }
+      .preview-title{
+
+      }
+      .preview-sub-title{
+        font-family: $SANS_SERIF_FONT;
+        margin-top: 0;
+      }
+      .project-info-link{
+        a:first-child{
+          button{
+            margin-left: 0;
+          }
+        }
+      }
+    }
+
+    .preview-image{
+      padding: 30px 0px 30px 30px;
+      @media(max-width: $LESS_THAN_LG) {
+          padding: 30px 10px 0px 10px;
+      }
+      @media(max-width: $LESS_THAN_MD) {
+          padding: 30px 30px 0px 30px;
+      }
+      @media(max-width: $LESS_THAN_SM) {
+          padding: 10px 20px 0px 20px;
+      }
+    }
+
+  }
+
+
+}

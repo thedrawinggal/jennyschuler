@@ -1,0 +1,146 @@
+.columns{
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: stretch;
+  flex-wrap: wrap;
+  @media(max-width: $LESS_THAN_LG) {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+
+
+  .column{
+    margin-top:20px;
+    margin-bottom:20px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+
+    @media(max-width: $LESS_THAN_LG) {
+        width: 90% !important;
+        justify-content: flex-start;
+        //align-items: center;
+    }
+    @media(max-width: $LESS_THAN_MD) {
+        width: 98% !important;
+    }
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center center;
+    }
+  }
+
+  .col{
+
+    &-100{
+      width: 100%;
+    }
+    &-95{
+      width: calc(95% - 30px);
+    }
+    &-90{
+      width: calc(90% - 30px);
+    }
+    &-80{
+      width: calc(80% - 30px);
+    }
+    &-75{
+      width: calc(75% - 30px);
+      &.divider{
+        width: calc(75% - 100px);
+      }
+    }
+    &-70{
+      width: calc(70% - 30px);
+      &.divider{
+        width: calc(70% - 100px);
+      }
+    }
+    &-66{
+      width: calc(66.6% - 30px);
+      &.divider{
+        width: calc(66.6% - 100px);
+      }
+    }
+    &-60{
+      width: calc(60% - 30px);
+      &.divider{
+        width: calc(60% - 100px);
+      }
+    }
+    &-50{
+      width: calc(50% - 30px);
+      &.divider{
+        width: calc(50% - 100px);
+      }
+    }
+    &-40{
+      width: calc(40% - 30px);
+      &.divider{
+        width: calc(40% - 100px);
+      }
+    }
+    &-30{
+      width: calc(30% - 30px);
+      &.divider{
+        width: calc(30% - 100px);
+      }
+    }
+    &-33{
+      width: calc(33.3% - 30px);
+      &.divider{
+        width: calc(33.3% - 100px);
+      }
+    }
+    &-25{
+      width: calc(25% - 30px);
+      &.divider{
+        width: calc(25% - 100px);
+      }
+    }
+    &-20{
+      width: calc(20% - 30px);
+      &.divider{
+        width: calc(20% - 100px);
+      }
+    }
+  }
+
+  .right-align{
+    margin-left: 0;
+    @media(max-width: $LESS_THAN_LG) {
+      margin: auto;
+    }
+  }
+
+  .overlay{
+    margin-top: -100px;
+    background-color: white;
+    z-index: 999;
+    @media(max-width: $LESS_THAN_LG) {
+      margin-top: 0;
+    }
+  }
+
+  .bordered{
+    border:2px solid $PRIMARY;
+    padding: 10%;
+  }
+
+  .divider{
+    border-right:1px solid;
+    padding-right:  50px;
+    @media(max-width: $LESS_THAN_LG) {
+      border-right:0;
+      padding-right: 0;
+      text-align: left;
+    }
+  }
+}

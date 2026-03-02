@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100;300;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+html,
+body {
+	@include responsive-type(2vw, 16px, 18px, 16px);
+	color: $BLACK;
+	font-family: $SERIF_FONT;
+	font-weight: $NORMAL_WEIGHT;
+	line-height: 200%;
+}
+
+h1 {
+	// 40px target
+	font-family: $SANS_SERIF_FONT;
+	font-weight: $THIN_WEIGHT;
+	@include responsive-type(4vw, 40px, 45px, 40px);
+	line-height: 120%;
+	margin: 10px 0;
+}
+
+h2 {
+	// 35px target
+	font-family: $SANS_SERIF_FONT;
+	font-weight: 200;
+	line-height: 120%;
+	margin: 10px 0;
+	@include responsive-type(3.5vw, 34px, 36px, 34px);
+}
+
+h3 {
+	// 30px target
+	font-family: $SANS_SERIF_FONT;
+	font-weight: $MEDIUM_WEIGHT;
+	//text-transform: uppercase;
+	line-height: 120%;
+	@include responsive-type(2.5vw, 18px, 20px, 18px);
+}
+
+h4 {
+	@include responsive-type(2.5vw, 18px, 20px, 18px);
+	font-family: $SANS_SERIF_FONT;
+	font-weight: $BOLD_WEIGHT;
+	text-transform: $UPPERCASE_TEXT;
+	//letter-spacing: 1px;
+	line-height: 25px;
+	position: relative;
+	margin-bottom: 20px;
+	margin-top: 20px;
+}
+
+h5 {
+	// 11px target
+	@include responsive-type(2vw, 14px, 14px, 14px);
+	font-family: $SANS_SERIF_FONT;
+	font-weight: $BOLD_WEIGHT;
+	//letter-spacing: 3px;
+	display: inline-block;
+	line-height: 25px;
+	position: relative;
+}
+h6 {
+	@include responsive-type(2vw, 14px, 14px, 14px);
+	font-family: $SANS_SERIF_FONT;
+	font-weight: $BOLD_WEIGHT;
+	text-transform: uppercase;
+	text-align: center;
+	line-height: 25px;
+	letter-spacing: 6px;
+	margin-bottom: 20px;
+}
+b, strong{
+	font-weight: $BOLD_WEIGHT;
+}
+i, em{
+	font-style: italic;
+}
+
+p {
+	// 20px target
+	font-family: $SANS_SERIF_FONT;
+	font-weight: $NORMAL_WEIGHT;
+	line-height: 200%;
+	margin-top: 20px;
+	margin-bottom: 20px;
+	@include responsive-type(2.8vw, 16px, 18px, 16px);
+	a{
+		text-decoration: underline;
+		font-weight: bold;
+	}
+
+}
+.quote{
+	@include responsive-type(3.5vw, 32px, 34px, 32px);
+	font-family: $SERIF_FONT;
+	font-style: italic;
+	font-weight: $NORMAL_WEIGHT;
+	line-height: 25px;
+	margin-bottom: 20px;
+}

@@ -1,0 +1,46 @@
+.media {
+
+  .media-videos{
+    margin-bottom: 30px;
+    padding: 0 6px;
+
+    .video-info{
+      margin-top: 20px;
+      @media(max-width: $LESS_THAN_LG){
+        margin-top: -20px;
+        width: 100%;
+      }
+
+      .title{
+        //font-style: italic;
+        text-transform: none;
+        line-height: 120%;
+        font-size: 24px;
+        font-weight: $NORMAL_WEIGHT;
+      }
+      .subtitle{
+        line-height: 120%;
+        text-transform: uppercase;
+      }
+      .date{
+        font-size: 16px;
+        font-family: $SANS_SERIF_FONT;
+      }
+      .desc{
+        p{
+          line-height: 140%;
+          @include responsive-type(1.2vw, 18px, 16px, 18px);
+        }
+        p:first-child{
+          margin-top: 10px;
+        }
+      }
+
+    }
+  }
+
+  .media-soundcloud{
+    margin-bottom: 40px;
+  }
+
+}

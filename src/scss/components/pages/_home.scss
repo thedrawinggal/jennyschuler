@@ -1,0 +1,218 @@
+.home{
+
+  .home-header{
+    margin-bottom: 50px;
+  }
+
+  .home-acclaim{
+    margin-top: -120px;
+
+    .quote{
+      width: 100%;
+    }
+  }
+
+  .home-cta{
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .header-content{
+    position: absolute;
+    z-index: 2;
+    width: 100%;
+    height: 100vh;
+    -webkit-user-select: none; /* Safari */
+    -moz-user-select: none; /* Firefox */
+    -ms-user-select: none; /* IE10+/Edge */
+    user-select: none; /* Standard */
+    @include flexbox(column, flex-end, flex-start);
+    @media(max-width: $LESS_THAN_LG){
+      margin-top: 0px;
+      height: 100vh;
+      @include flexbox(column, flex-end, flex-start);
+    }
+    @media(max-height: 750px){
+      margin-top: 0px;
+    }
+    .container{
+      margin: 0 auto;
+      @media(max-width: $LESS_THAN_SM){
+        margin: auto;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: flex-end;
+        align-content: flex-end;
+        justify-content: center;
+        height: 100%;
+      }
+      //background-color: red;
+    }
+    .photo-credit{
+      text-align: right;
+      margin-bottom: 100px;
+      line-height: 120%;
+      padding-right: 24px;
+      font-size: 14px;
+
+      span{
+        background-color: white;
+        padding: 6px 10px;
+      }
+      @media(max-width: $LESS_THAN_SM){
+        text-align: center;
+        background-color: white;
+        padding: 6px;
+        
+        span{
+          padding: 6px;
+          background-color: transparent;
+        }
+      }
+      @media(max-height: 600px){
+        margin-bottom: 80px;
+      }
+    }
+    .logomark{
+      width: 450px;
+      padding: 24px 24px 44px 24px;
+      z-index: 1000;
+      display: flex;
+
+      @media(max-width: $LESS_THAN_MD){
+        height: auto;
+        width: 80%;
+        max-width: 400px;
+      }
+      @media(max-width: $LESS_THAN_SM){
+        display: none;
+      }
+
+      img {
+        height: 100%;
+        width: 100%;
+        object-fit: contain;
+        object-position: center;
+      }
+    }
+    .logomark-xs{
+      display: none;
+      padding: 24px;
+      z-index: 1000;
+
+      img {
+        height: 100%;
+        width: 100%;
+        object-fit: contain;
+        object-position: center;
+      }
+
+      @media(max-width: $LESS_THAN_SM){
+        display: flex;
+        margin-left: auto;
+        margin-right: auto;
+        height: 80%;
+        width: 80%;
+        max-width: 200px;
+        max-height: 300px;
+        padding: 20px;
+        align-items: flex-end;
+        flex-wrap: wrap;
+        flex-direction: row;
+        align-content: flex-end;
+        justify-content: center;
+
+      }
+      @media(max-height: 600px){
+        max-height: 200px;
+        padding: 30px;
+        align-items: flex-end;
+      }
+      @media(max-height: 500px){
+        img {
+          height: 140px;
+        }
+      }
+    }
+  }
+
+  .hero-image {
+    background-position: center center;
+    background-size: cover;
+    text-align: right;
+
+    &.bottom{
+      img{
+        object-position: bottom !important;
+      }
+    }
+    &.center{
+      img{
+        object-position: center !important;
+      }
+    }
+    &.top{
+      img{
+        object-position: top !important;
+      }
+    }
+
+    img {
+      width: 100%;
+      height: 100vh;
+      object-fit: cover;
+      object-position: center;
+    }
+
+  }
+
+  .introduction{
+    @include flexbox(row, space-around, flex-start, wrap);
+    @media(max-width: $LESS_THAN_MD){
+      margin-top: 0;
+    }
+    button{
+      border-color: $PRIMARY;
+      color: $PRIMARY;
+      &:hover{
+  			background-color: $ACCENT;
+  			color: $WHITE;
+  		}
+      &:first-child{
+        margin-left: 0;
+      }
+    }
+
+    .featured-image{
+      //max-width: 540px;
+      //margin: 0 30px;
+      width: 40%;
+      @media(max-width: $LESS_THAN_MD){
+        width: 90%;
+        margin: 0;
+      }
+
+      img{
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        object-position: center;
+      }
+    }
+    .featured-content{
+      width: 50%;
+      @media(max-width: $LESS_THAN_MD){
+        width: 90%;
+      }
+    }
+  }
+
+
+
+
+}

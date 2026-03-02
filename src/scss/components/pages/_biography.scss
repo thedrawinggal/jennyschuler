@@ -1,0 +1,16 @@
+.biography {
+  //@include responsive-sizing(margin-bottom, -140px, -120px, -100px, -60px);
+  .bio{
+    h4{
+      padding-top: 0;
+      margin-top: 0;
+    }
+  }
+
+  .download-materials{
+    @media (max-width:$LESS_THAN_MD){
+      display: none;
+    }
+  }
+
+}

@@ -1,0 +1,108 @@
+.media-nav{
+  border-left: 2px solid $BLACK;
+
+  @media(max-width: $LESS_THAN_LG){
+    border: none;
+    text-align: center;
+    margin: auto;
+    padding: 0;
+
+    ul{
+      margin: 30px 0 !important;
+    }
+
+    li{
+      display: inline-block;
+      margin: 10px 0 0 0 !important;
+      &:hover{
+        transform: translateX(0px) !important;
+        //transform: translateY(-7px) !important;
+      }
+    }
+  }
+  .media-nav-download-title{
+    margin-bottom: 20px;
+    color: white;
+    letter-spacing: 1px;
+    font-style: italic;
+    font-family: $SERIF_FONT;
+    background-color:$BLACK;
+    padding: 6px 20px;
+    border-radius: 0 100px 100px  0;
+    @media(max-width: $LESS_THAN_LG){
+      //display: none;
+      background-color:transparent;
+      color: $BLACK;
+      padding: 0;
+      border-bottom: 1px solid $BLACK;
+      border-radius: 0;
+    }
+  }
+  &.media-nav-container{
+      @media(max-width: $LESS_THAN_LG){
+        //margin-top: -60px;
+      }
+  }
+
+  &.download{
+    @media(max-width: $LESS_THAN_LG){
+      border-top: 0;
+      border-bottom: 0;
+      .menu{
+        margin: auto !important;
+        
+      }
+    }
+  }
+
+  .buttons{
+    @media(max-width: $LESS_THAN_LG){
+      text-align: center;
+      justify-content: center;
+    }
+  }
+
+  .menu{
+    margin-left: 0;
+  }
+
+  li{
+    list-style: none;
+    margin-bottom: 10px;
+		
+    a{
+      //border: 2px solid $BLACK;
+      color: $BLACK;
+      border-radius: 100px;
+      font-family: $SANS_SERIF_FONT;
+      padding: 14px 20px;
+      background-color: transparent;
+      outline: none;
+      font-weight: bold;
+      margin: 10px 20px;
+      @include responsive-type(1.5vw, 12px, 14px, 12px);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+  		cursor: pointer;
+      line-height: 50px;
+      @media(max-width: $LESS_THAN_LG){
+        margin: 14px 10px;
+      }
+      &:hover{
+        background-color: $BLACK;
+        color: $WHITE;
+      }
+    }
+  }
+
+  .current_page_item {
+    a {
+      background-color: $SECONDARY;
+      border: none;
+      color: $BLACK;
+      border-radius: 100px;
+      font-family: $SANS_SERIF_FONT;
+    }
+  }
+
+}

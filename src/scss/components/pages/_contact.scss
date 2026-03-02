@@ -1,0 +1,59 @@
+.contact {
+
+  .contact-image{
+    @include flexbox(column, flex-end, flex-start, wrap);
+    @media(max-width: $LESS_THAN_MD){
+      @include flexbox(column, center, center, wrap);
+    }
+
+    img {
+      height: 100%;
+      width: 100%;
+      object-fit: contain;
+      object-position: contain;
+      align-self: flex-start;
+    }
+    .contact-info{
+      background-color: $ACCENT;
+      color: $WHITE;
+      margin: -170px 40px 40px 40px;
+      z-index: 1000;
+      @include flexbox(row, flex-start, center, wrap);
+      @include responsive-sizing(padding, 40px, 40px, 30px, 30px);
+      @media(max-width: $LESS_THAN_MD){
+        text-align: center;
+        @include flexbox(column, center, center, wrap);
+      }
+      @media(max-width: $LESS_THAN_SM){
+        margin: -50px 10px 10px 10px;
+      }
+      .intro{
+        @media(max-width: $LESS_THAN_XSM){
+          display: none;
+        }
+        &:after{
+          content: '|';
+          padding: 0 10px;
+          @media(max-width: $LESS_THAN_MD){
+            display: none;
+          }
+        }
+      }
+      .email{
+        font-size: 28px;
+        font-weight: 200;
+        font-family: $SERIF_FONT;
+        a{
+          word-break: break-all;
+          color: $WHITE;
+        }
+        @media(max-width: $LESS_THAN_SM){
+          padding: 0;
+          font-size: 18px;
+        }
+      }
+    }
+
+  }
+
+}

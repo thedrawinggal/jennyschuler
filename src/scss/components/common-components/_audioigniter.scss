@@ -1,0 +1,68 @@
+.ai-player-wrapper{
+  width: 100% !important;
+}
+.ai-audioigniter{
+  
+  .ai-wrap{
+    background-color: $WHITE;
+    border: 2px solid $LIGHT_GRAY;
+    color:$BLACK;
+
+    .ai-track-no-thumb{
+      display: none;
+    }
+    .ai-scroll-wrap>div:last-child div {
+      background-color: $WHITE!important;
+    }
+    .ai-volume-bar{
+      background-color: $WHITE;
+      border-right: 1px solid $WHITE;
+    }
+    .ai-volume-bar.ai-volume-bar-active:before {
+      background-color: $PRIMARY;
+    }
+    .ai-audio-control{
+      background-color: $PRIMARY;
+    }
+    .ai-track-progress-bar{
+      background-color: $LIGHT_GRAY;
+    }
+    .ai-track-progress{
+      background-color: $PRIMARY;
+    }
+    .ai-track{
+      background-color: $WHITE;
+      color:$BLACK;
+
+      &:hover{
+        .ai-track-btn svg {
+          fill: $PRIMARY;
+        }
+      }
+      &.ai-track-active{
+        background-color: $LIGHT_GRAY;
+        color:$BLACK;
+        //border: 1px solid $PRIMARY;
+      }
+    }
+    .ai-track-control{
+      border-left: none;
+    }
+    .ai-track-name{
+      font-family: $SANS_SERIF_FONT;
+      font-weight: $BOLD_WEIGHT;
+    }
+    .ai-btn{
+      background-color: $WHITE;
+      color: $BLACK;
+      border: 1px solid $PRIMARY;
+      svg{
+        fill: $PRIMARY;
+      }
+    }
+  }
+
+  .ai-track-btn svg {
+    fill: $BLACK;
+  }
+}

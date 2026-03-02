@@ -1,0 +1,56 @@
+
+// ---------- typography ---------- //
+$THIN_WEIGHT: 100;
+$EXTRA_WEIGHT: 100;
+$LIGHT_WEIGHT:300;
+$NORMAL_WEIGHT: 300;
+$BOOK_WEIGHT: 500;
+$MEDIUM_WEIGHT: 500;
+$SEMI_BOLD_WEIGHT: 600;
+$BOLD_WEIGHT: 600;
+$HEAVY_WEIGHT: 600;
+$BLACK_WEIGHT: 600;
+$CAPITALIZE_TEXT: capitalize;
+$UPPERCASE_TEXT: uppercase;
+$LOWERCASE_TEXT: lowercase;
+$NONE_TEXT: none;
+$SERIF_FONT: 'PT Serif', serif;
+$SANS_SERIF_FONT: 'Lexend', sans-serif;
+
+
+// ---------- colors ---------- //
+$SKY: #b0daff;
+$DAWN: #e6f3ff;
+$ONYX: #35393C; 
+
+$WHITE: #fff;
+$BLACK: $ONYX;
+$PRIMARY: $DAWN;
+$SECONDARY: $SKY;
+$ACCENT: $ONYX;
+$GRAY: $ONYX;
+$LIGHT_GRAY: #f8f8f8;
+
+// ---------- MODAL ---------- //
+
+$MODAL_CAPTION_COLOR: rgba(0, 0, 0, 0.85);
+$MODAL_CAPTION_TEXT_COLOR: $WHITE;
+$MODAL_BG_COLOR: rgba(0, 0, 0, 0.8);
+$MODAL_CLOSE_COLOR: $SKY;
+
+// ---------- misc ---------- //
+$SHORT_TRANSITION: .3s all ease-in-out;
+$LONG_TRANSITION: .5s all ease-in-out;
+$COL_PADDING : 30px;
+
+// ---------- BREAKPOINTS ---------- //
+$LESS_THAN_XSM: 399.98px;
+$XSM: 400px;
+$LESS_THAN_SM: 575.98px;
+$SM: 576px;
+$MD: 768px;
+$LESS_THAN_MD: 767.98px;
+$LG: 992px;
+$LESS_THAN_LG: 991.98px;
+$XL: 1200px;
+$LESS_THAN_XL: 1199.98px;

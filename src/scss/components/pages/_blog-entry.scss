@@ -1,0 +1,22 @@
+.blog-entry {
+  margin-bottom: 60px;
+
+  .blog-title{
+    margin-bottom: 0;
+    h1{
+      margin-bottom: 0;
+      line-height: 120%;
+    }
+  }
+  .entry-date{
+    font-weight: bold;
+  }
+  .edit-link{
+    font-size:14px;
+    font-family: $SANS_SERIF_FONT;
+    font-weight: bold;
+  }
+  .cat-links, .tag-links{
+    font-size: 14px;
+  }
+}

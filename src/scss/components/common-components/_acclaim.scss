@@ -1,0 +1,69 @@
+.acclaim{
+  @include flexbox(row, center, stretch, wrap);
+
+    .quote{
+      border: 2px solid $SECONDARY;
+      position: relative;
+      margin: 10px 0;
+
+      a{
+        color: $BLACK;
+      }
+
+      .quote-label{
+        margin-bottom: 10px;
+        span{
+          background-color: $PRIMARY;
+          color: $BLACK;
+          text-transform: uppercase;
+          font-style: normal;
+          font-weight: 600;
+          font-family: $SANS_SERIF_FONT;
+          @include responsive-type(2vw, 14px, 14px, 14px);
+          padding: 5px 10px;
+        }
+      }
+
+      .interview-label{
+        margin-bottom: 10px;
+        span{
+          background-color: $PRIMARY;
+          color: $WHITE;
+          font-style: normal;
+          @include responsive-type(2.5vw, 18px, 20px, 18px);
+          padding: 5px 10px;
+        }
+      }
+
+      .quote-inner{
+        background-color: $WHITE;
+        padding: 50px 50px 50px 60px;
+        @media(max-width: $LESS_THAN_MD){
+          padding: 30px;
+        }
+        .date{
+          font-size: 14px;
+          margin-left: 16px;
+          line-height: 100%;
+        }
+        h3{
+          //font-style: italic;
+          font-family: $SERIF_FONT;
+          //margin-bottom: 10px;
+          @include responsive-type(3.5vw, 24px, 26px, 24px);
+          font-style: italic;
+          letter-spacing: 0px;
+        }
+        h4{
+          font-size: 12px;
+          font-weight: 900;
+          font-family: $SANS_SERIF_FONT;
+          text-transform: uppercase;
+          letter-spacing: 4px;
+          word-break: break-all;
+          font-weight: $BOLD_WEIGHT;
+          margin-bottom: 0;
+        }
+      }
+    }
+  }

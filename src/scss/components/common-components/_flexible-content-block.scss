@@ -1,0 +1,54 @@
+.flexible-content-block{
+  background-color: $BLACK;
+  color: $WHITE;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  @include flexbox(row, center, center, wrap);
+  @include responsive-sizing(padding, 60px 20px, 50px 20px, 40px 20px, 30px 20px);
+
+  @media(max-width: $LESS_THAN_MD){
+    margin-top: 0;
+  }
+
+  .light{
+    color: $WHITE !important;
+
+    .divider{
+      border-color: $WHITE !important;
+    }
+    h1, h2, h3, h4, h5, p{
+      color: $WHITE !important;
+    }
+    a{
+      color: $WHITE !important;
+    }
+  }
+  .dark{
+    color: $BLACK !important;
+
+    .divider{
+      border-color: $PRIMARY !important;
+    }
+    h1, h2, h3, h4, h5{
+      color: $PRIMARY !important;
+    }
+
+  }
+
+  .text-block{
+    margin: 15px auto;
+
+    h5{
+      font-weight: 900;
+      @include responsive-type(1.5vw, 14px, 16px, 14px);
+    }
+
+    p{
+      text-align: left !important;
+    }
+
+  }
+
+
+}

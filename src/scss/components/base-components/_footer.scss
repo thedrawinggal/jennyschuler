@@ -1,0 +1,26 @@
+.site-footer {
+	width: 100%;
+	@include responsive-type(1.5vw, 12px, 14px, 12px);
+	text-transform: uppercase;
+	font-family: $SANS_SERIF_FONT;
+
+	@media(max-width: $LESS_THAN_LG){
+		text-align: center;
+		@include flexbox(column, center, center, wrap);
+	}
+
+	.footer{
+		width: 100%;
+		background-color: $BLACK;
+		color: $WHITE;
+		.content{
+			@include flexbox(row, space-between, flex-start, wrap);
+			@include responsive-sizing(padding, 8px 30px, 8px 20px, 8px 10px, 8px 10px);
+			font-size: 10px;
+			letter-spacing: 2px;
+			@media(max-width: $LESS_THAN_LG){
+				@include flexbox(column, center, center, wrap);
+			}
+		}
+	}
+}
