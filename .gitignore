@@ -1,22 +1,26 @@
-# macOS
-.DS_Store
+# This repository intentionally contains custom WordPress theme code only.
+/*
+!/.gitignore
+!/wp-content/
 
-# Node/build artifacts
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
+# Exclude everything under wp-content except themes.
+/wp-content/*
+!/wp-content/themes/
 
-# Build caches
-.cache/
-.sass-cache/
-*.tmp
-*.swp
+# WordPress default themes can be reinstalled from WordPress itself.
+/wp-content/themes/twentytwenty*/
 
-# Theme bundle artifacts
-bundled/
+# Local metadata and generated dependencies.
+**/.DS_Store
+**/.git/
+**/node_modules/
+**/.cache/
+**/.parcel-cache/
+**/.sass-cache/
+**/*.log
 
-# Local environment/config
-.env
-.env.*
+# Local bundles, theme backups, and licensed package archives.
+**/*.zip
+**/*.tar
+**/*.tar.gz
+**/*.tgz
